@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MKG Online Shopping</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+           <div class="logo">
+  <div class="logo-img">
+    <img src="./logoofmahi.png" alt="MKG Shopping Logo" />
+  </div>
+  <div class="logo-text">MKG Shopping</div>
+</div>
+
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <h1>Welcome to MKG's Online Shopping.</h1>
+            <p>የተለያዩ ሽቶዎች, ኮስሜቲክስ, ኤሌክትሮኒክስ እና ጌጣጌጦች በተመጣጣኝ ዋጋ እና ጥራት ያግኙ።</p>
+            <p> ከ shein ማንኛውም ትዛዝ እንቀበላለን።</p>
+            <p>Free delivery in Bahirdar and Addis Ababa</p>
+            <a href="#products" class="cta-button">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">We provide the best shopping experience with quality products and excellent customer service</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Free Delivery</h3>
+                    <p>Free delivery in Bahirdar and Addis Ababa for all orders.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Free Samples</h3>
+                    <p>Get free samples with your orders to try our products.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-percentage"></i>
+                    </div>
+                    <h3>6 Months No Tax</h3>
+                    <p>Enjoy 6 months of tax-free shopping on all products.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Our customer service is available anytime to help you.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+<section class="products" id="products">
+    <div class="container">
+        <h2 class="section-title">Our Products</h2>
+        <p class="section-subtitle">Discover our wide range of high-quality products at competitive prices</p>
+        <div class="categories">
+            <div class="category">
+                <div class="category-img">
+                    <img src="./perfume.jpg" alt="Perfumes">
+                    <div class="category-badge">Popular</div>
+                </div>
+                <div class="category-content">
+                    <h3>የተለያዩ ሽቶዎች</h3>
+                    <p>Various perfumes from international brands. Long-lasting fragrances for all occasions.</p>
+                    <a href="#" class="cta-button" style="padding: 8px 20px; font-size: 0.9rem;">Explore</a>
+                </div>
+            </div>
+            <div class="category">
+                <div class="category-img">
+                    <img src="./Electronics.jpg" alt="Electronics">
+                    <div class="category-badge">New</div>
+                </div>
+                <div class="category-content">
+                    <h3>Electronics</h3>
+                    <p>Latest smartphones, gadgets and electronics. We handle mobile phones responsibly.</p>
+                    <a href="#" class="cta-button" style="padding: 8px 20px; font-size: 0.9rem;">Explore</a>
+                </div>
+            </div>
+            <div class="category">
+                <div class="category-img">
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1180&q=80" alt="Cosmetics">
+                </div>
+                <div class="category-content">
+                    <h3>Cosmetics</h3>
+                    <p>High-quality cosmetics and beauty products. Skin-friendly brands for your beauty routine.</p>
+                    <a href="#" class="cta-button" style="padding: 8px 20px; font-size: 0.9rem;">Explore</a>
+                </div>
+            </div>
+            <div class="category">
+                <div class="category-img">
+                    <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80" alt="Jewelry">
+                </div>
+                <div class="category-content">
+                    <h3>ጌጣጌጦች</h3>
+                    <p>Beautiful jewelry for ears, neck, and hands. Handmade & trendy accessories.</p>
+                    <a href="#" class="cta-button" style="padding: 8px 20px; font-size: 0.9rem;">Explore</a>
+                </div>
+            </div>
+            <div class="category">
+                <div class="category-img">
+                    <img src="./Fashion.jpg" alt="Fashion">
+                    <div class="category-badge">Trending</div>
+                </div>
+                <div class="category-content">
+                    <h3>Fashion</h3>
+                    <p>Stylish clothing and accessories for men and women. Stay trendy with our latest collections.</p>
+                    <a href="#" class="cta-button" style="padding: 8px 20px; font-size: 0.9rem;">Explore</a>
+                </div>
+            </div>
+            <div class="category">
+                <div class="category-img">
+                    <img src="./Home.jpg" alt="Home Essentials">
+                    <div class="category-badge">Best Seller</div>
+                </div>
+                <div class="category-content">
+                    <h3>Home Essentials</h3>
+                    <p>Everything you need for a cozy home — kitchenware, decor, and daily-use items.</p>
+                    <a href="#" class="cta-button" style="padding: 8px 20px; font-size: 0.9rem;">Explore</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-subtitle">Get in touch with us for orders, inquiries, or support</p>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Location</h3>
+                            <p>Bahirdar, Addis Ababa</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p> 0903789109</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-telegram"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Telegram</h3>
+                            <p><a href="https://t.me/MKG4444" target="_blank">@MKG4444</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Shein Orders</h3>
+                            <p>We accept any order from Shein</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Working Hours</h3>
+                            <p>Monday - Saturday: 8:00 AM - 8:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <h3>Send us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="Enter your phone number">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject">
+                                <option>Order Inquiry</option>
+                                <option>Product Information</option>
+                                <option>Delivery Question</option>
+                                <option>Complaint</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" placeholder="Type your message here..." required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chatbot -->
+    <div class="chatbot">
+        <div class="chat-button">
+            <i class="fas fa-comment-dots"></i>
+        </div>
+        <div class="chat-window">
+            <div class="chat-header">MKG Assistant</div>
+            <div class="chat-messages">
+                <div class="message bot">Hello! How can I help you today?</div>
+            </div>
+            <div class="chat-input">
+                <input type="text" placeholder="Type your message...">
+                <button><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MKG Shopping</h3>
+                    <p>Your trusted online shopping partner for quality products at affordable prices.</p>
+                    <div class="social-icons">
+                        <a href="https://t.me/MKG4444" target="_blank"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <p><a href="#home">Home</a></p>
+                    <p><a href="#services">Services</a></p>
+                    <p><a href="#products">Products</a></p>
+                    <p><a href="#contact">Contact</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone"></i> 0903789109</p>
+                    <p><i class="fab fa-telegram"></i> @MKG4444</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Bahirdar, Addis Ababa</p>
+                </div>
+            </div>
+            <div class="copyright">
+  <p>&copy; 2025 MKG Online Shopping. All rights reserved.</p>
+  <p>
+    Design and Developed by 
+    <a href="https://h-meskel-yihun.vercel.app" target="_blank" style="color: #FF7F00; text-decoration: none;">
+      H/meskel Yihun
+    </a>
+  </p>
+</div>
+
+        </div>
+    </footer>
+
+    <script src="Script.js">
+       
+    </script>
+</body>
+</html>
+       
